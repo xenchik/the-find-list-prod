@@ -1,27 +1,26 @@
-// components/Header.tsx
+// --- components/Header.tsx ---
 import Link from 'next/link';
-import { useSupabaseClient, useUser } from '@supabase/auth-helpers-react';
 
 export default function Header() {
-  const supabase = useSupabaseClient();
-  const user = useUser();
-
-  const handleLogout = async () => {
-    await supabase.auth.signOut();
-    window.location.href = '/';
-  };
-
-  return (
-    <header className="bg-white shadow p-4 flex justify-between items-center">
-      <Link href="/" className="text-xl font-bold">The Find List</Link>
-      <nav className="space-x-4">
-        <Link href="/wishlist">Wishlist</Link>
-        {user ? (
-          <button onClick={handleLogout} className="text-blue-500">Logout</button>
-        ) : (
-          <Link href="/login" className="text-blue-500">Login</Link>
-        )}
-      </nav>
-    </header>
-  );
+    return (
+        <header className="max-w-4xl mx-auto px-6 py-6 flex justify-between items-center border-b">
+            <Link href="/" className="text-2xl font-serif font-bold text-gray-900">
+                The Find List
+            </Link>
+            <nav className="space-x-6 text-gray-700 font-medium">
+                <Link href="/blog" className="hover:underline">
+                    Blog
+                </Link>
+                <Link href="/search" className="hover:underline">
+                    Search Bags
+                </Link>
+                <Link href="/wishlist" className="hover:underline">
+                    Wishlist
+                </Link>
+                <Link href="/about" className="hover:underline">
+                    About
+                </Link>
+            </nav>
+        </header>
+    );
 }
