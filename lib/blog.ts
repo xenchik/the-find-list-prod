@@ -3,33 +3,46 @@ import fs from 'fs';
 import path from 'path';
 import matter from 'gray-matter';
 
-const postsDirectory = path.join(process.cwd(), 'content/blog');
+const contentDirectory = path.join(process.cwd(), 'content', 'blog');
 
-export function getSortedPostsData() {
-    const fileNames = fs.readdirSync(postsDirectory);
-    const allPostsData = fileNames.map((fileName) => {
-        const slug = fileName.replace(/\.md$/, '');
-        const fullPath = path.join(postsDirectory, fileName);
-        const fileContents = fs.readFileSync(fullPath, 'utf8');
-        const matterResult = matter(fileContents);
+export type Post = {
+    slug: string;
+    title: string;
+    date: string;
+    excerpt: string;
+    coverImage?: string | null;
+    tags?: string[];
+    content: string;
+};
 
-        return {
-            slug,
-            ...(matterResult.data as { date: string; title: string; description: string }),
-        };
-    });
-
-    return allPostsData.sort((a, b) => (a.date < b.date ? 1 : -1));
+// Get all slugs for a given locale, fallback to 'en'
+export function getPostSlugs(locale: string = 'en'): string[] {
+    const localeDir = path.join(contentDirectory, locale);
+    if (!fs.existsSync(localeDir)) return [];
+    return fs.readdirSync(localeDir).filter((file) => file.endsWith('.md'));
 }
 
-export function getPostData(slug: string) {
-    const fullPath = path.join(postsDirectory, `${slug}.md`);
+// Get post data from slug + locale, fallback to 'en'
+export function getPostData(slug: string, locale: string = 'en'): Post {
+    const realSlug = slug.replace(/\.md$/, '');
+    const fullPath = path.join(contentDirectory, locale, `${realSlug}.md`);
     const fileContents = fs.readFileSync(fullPath, 'utf8');
-    const matterResult = matter(fileContents);
+    const { data, content } = matter(fileContents);
 
     return {
-        slug,
-        content: matterResult.content,
-        ...(matterResult.data as { date: string; title: string; description: string }),
+        slug: realSlug,
+        title: data.title || 'Untitled Post',
+        date: data.date || 'Unknown date',
+        excerpt: data.excerpt || content.slice(0, 160) + '...',
+        coverImage: data.coverImage || null,
+        tags: data.tags || [],
+        content,
     };
+}
+
+// Get all posts sorted by date for locale, fallback to 'en'
+export function getSortedPostsData(locale: string = 'en'): Post[] {
+    const slugs = getPostSlugs(locale);
+    const posts = slugs.map((slug) => getPostData(slug, locale));
+    return posts.sort((a, b) => (a.date < b.date ? 1 : -1));
 }
