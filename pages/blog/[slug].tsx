@@ -3,7 +3,11 @@ import { GetStaticPaths, GetStaticProps } from 'next';
 import { marked } from 'marked';
 import Head from 'next/head';
 import Header from '../../components/Header';
+<<<<<<< HEAD
 import { getPostData, getSortedPostsData, getPostSlugs } from '../../lib/blog';
+=======
+import { getPostData, getSortedPostsData } from '../../lib/blog';
+>>>>>>> f322d4f97b8e52b7ce56d585a3a904374c550e51
 import { Post } from '../../types/blog';
 
 type Props = {
