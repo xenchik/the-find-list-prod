@@ -1,10 +1,10 @@
-// --- types/blog.ts ---
+// types/blog.ts
 export type Post = {
     slug: string;
     title: string;
     date: string;
     excerpt: string;
-    content: string;
+    coverImage?: string | null;
     tags?: string[];
-    coverImage?: string;
+    content: string;
 };

@@ -1,16 +1,8 @@
-<<<<<<< HEAD
-﻿// --- pages/index.tsx ---
-=======
 // --- pages/index.tsx ---
->>>>>>> f322d4f97b8e52b7ce56d585a3a904374c550e51
 import Link from 'next/link';
 import Head from 'next/head';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
-<<<<<<< HEAD
-import LanguageSwitcher from '../components/LanguageSwitcher'; // Optional for later
-=======
->>>>>>> f322d4f97b8e52b7ce56d585a3a904374c550e51
 import { getSortedPostsData } from '../lib/blog';
 import { Post } from '../types/blog';
 
@@ -23,21 +15,12 @@ export default function Home({ posts }: Props) {
         <>
             <Head>
                 <title>The Find List Blog</title>
-<<<<<<< HEAD
                 <meta
                     name="description"
                     content="Explore rare, vintage, and pre-loved designer bags."
                 />
             </Head>
-
             <Header />
-            <LanguageSwitcher /> {/* Add when you build this */}
-
-=======
-                <meta name="description" content="Explore rare, vintage, and pre-loved designer bags." />
-            </Head>
-            <Header />
->>>>>>> f322d4f97b8e52b7ce56d585a3a904374c550e51
             <main className="max-w-4xl mx-auto px-6 pt-16 pb-24 font-serif">
                 {/* Hero Section */}
                 <section className="mb-16 text-center">
@@ -45,12 +28,7 @@ export default function Home({ posts }: Props) {
                         The Find List
                     </h1>
                     <p className="text-lg text-gray-600 max-w-xl mx-auto leading-relaxed">
-<<<<<<< HEAD
-                        Discover rare, vintage, and pre-loved luxury bags from around the
-                        world.
-=======
                         Discover rare, vintage, and pre-loved luxury bags from around the world.
->>>>>>> f322d4f97b8e52b7ce56d585a3a904374c550e51
                     </p>
                     <button
                         className="mt-8 bg-black text-white uppercase text-sm tracking-widest py-3 px-6 rounded hover:bg-gray-900 transition"
@@ -104,23 +82,13 @@ export default function Home({ posts }: Props) {
                     </ul>
                 </section>
             </main>
-<<<<<<< HEAD
-
-=======
->>>>>>> f322d4f97b8e52b7ce56d585a3a904374c550e51
             <Footer />
         </>
     );
 }
 
-<<<<<<< HEAD
-// Localized static props
 export async function getStaticProps({ locale }: { locale: string }) {
-    const posts = getSortedPostsData(locale || 'en');
-=======
-export async function getStaticProps() {
-    const posts = getSortedPostsData();
->>>>>>> f322d4f97b8e52b7ce56d585a3a904374c550e51
+    const posts = getSortedPostsData(locale);
     return {
         props: {
             posts,

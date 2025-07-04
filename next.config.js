@@ -1,12 +1,8 @@
 // next.config.js
-
-/** @type {import('next').NextConfig} */
-const nextConfig = {
-    i18n: {
-        locales: ['en', 'es', 'zh', 'ja', 'ko'], // Add any languages you plan to support
-        defaultLocale: 'en',                    // Default language (English)
-    },
+module.exports = {
     reactStrictMode: true,
+    i18n: {
+        locales: ['en', 'ja', 'ko', 'es', 'zh'],
+        defaultLocale: 'en',
+    },
 };
-
-module.exports = nextConfig;
