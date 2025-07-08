@@ -36,6 +36,8 @@ Kate Spade has a cult following for her whimsical bags shaped like pineapples, t
 
 🍿 *Keep an eye out for vintage or seasonal designs—some go fast and never return.*
 
+[buy here](https://ebay.us/1B08l0)
+
 ---
 
 ### 2. **Judith Leiber Crystal Minaudières**
