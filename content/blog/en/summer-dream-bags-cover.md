@@ -3,7 +3,7 @@ title: "5 Dreamy Summer Bags That Are Actually Worth Hunting For"
 date: "2025-07-02"
 excerpt: "From raffia revival to pastel mini totes, these are the summer bags we’re adding to our wishlist—and where to actually shop them."
 tags: ["summer", "wishlist", "ebay finds", "pastel bags", "raffia", "affiliate"]
-coverImage: "/images/summer-dream-bags-cover.jpg"
+coverImage: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//summer-dream.jpg"
 ---
 
 It’s summer bag season — and we’ve scoured the market (and our wishlists) for the **top 5 dreamy bags** that scream summer and sunshine. Best part? We found most of them on eBay, ready to be added to your closet.
@@ -21,7 +21,7 @@ A rare gem that feels like a day at the Riviera. Understated, structured, and ti
 - Typically hard to find—but worth it!
 
 🔗  
-[![Shop this bag on eBay](https://upload.wikimedia.org/wikipedia/commons/1/17/Ebay_logo.png)](https://www.ebay.com/itm/example-affiliate-link)
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
 
 **[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
 

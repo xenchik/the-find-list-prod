@@ -5,6 +5,8 @@ import Header from '../../components/Header';
 import Footer from '../../components/Footer';
 import { getPostData, getPostSlugs } from '../../lib/blog';
 import { Post } from '../../types/blog';
+import { getProductJsonLd } from '../../lib/jsonLdHelpers';
+
 
 type Props = {
     post: Post;

@@ -1,28 +1,36 @@
-export function getProductJsonLdArray(products: {
+// lib/jsonLdHelpers.ts
+export function getProductJsonLd({
+    name,
+    description,
+    image,
+    url,
+    brand,
+    price,
+}: {
     name: string;
     description: string;
     image: string;
     url: string;
     brand: string;
     price?: string;
-}[]) {
-    return products.map((product) => ({
-        "@context": "https://schema.org",
+}) {
+    return {
+        "@context": "https://schema.org/",
         "@type": "Product",
-        name: product.name,
-        image: product.image,
-        description: product.description,
+        name,
+        image,
+        description,
         brand: {
             "@type": "Brand",
-            name: product.brand,
+            name: brand,
         },
         offers: {
             "@type": "Offer",
-            url: product.url,
+            url,
             priceCurrency: "USD",
-            price: product.price || "0.00",
-            availability: "https://schema.org/InStock",
+            price: price || "0.00",
             itemCondition: "https://schema.org/UsedCondition",
+            availability: "https://schema.org/InStock",
         },
-    }));
+    };
 }
