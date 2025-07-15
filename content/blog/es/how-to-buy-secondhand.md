@@ -1,6 +1,4 @@
-﻿Folder: /content/blog/es/
-
----
+﻿---
 title: "Cómo comprar un bolso de diseñador de segunda mano en línea (de forma segura)"
 date: "2025-07-11"
 excerpt: "Desde políticas de devolución hasta sitios confiables: todo lo que necesitas saber antes de comprar un bolso de lujo de segunda mano por Internet."

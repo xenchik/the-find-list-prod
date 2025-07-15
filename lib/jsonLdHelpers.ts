@@ -15,22 +15,22 @@ export function getProductJsonLd({
     price?: string;
 }) {
     return {
-        "@context": "https://schema.org/",
-        "@type": "Product",
+        '@context': 'https://schema.org',
+        '@type': 'Product',
         name,
         image,
         description,
         brand: {
-            "@type": "Brand",
+            '@type': 'Brand',
             name: brand,
         },
         offers: {
-            "@type": "Offer",
+            '@type': 'Offer',
             url,
-            priceCurrency: "USD",
-            price: price || "0.00",
-            itemCondition: "https://schema.org/UsedCondition",
-            availability: "https://schema.org/InStock",
+            priceCurrency: 'USD',
+            price: price || '0.00',
+            availability: 'https://schema.org/InStock',
+            itemCondition: 'https://schema.org/UsedCondition',
         },
     };
 }

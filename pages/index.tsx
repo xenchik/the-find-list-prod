@@ -1,10 +1,11 @@
-// --- pages/index.tsx ---
+﻿// --- pages/index.tsx ---
 import Link from 'next/link';
 import Head from 'next/head';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import { getSortedPostsData } from '../lib/blog';
 import { Post } from '../types/blog';
+import { getPostMetaData } from '../lib/blog';
 
 type Props = {
     posts: Post[];
@@ -88,7 +89,8 @@ export default function Home({ posts }: Props) {
 }
 
 export async function getStaticProps({ locale }: { locale: string }) {
-    const posts = getSortedPostsData(locale);
+    const posts = getPostMetaData(locale);
+
     return {
         props: {
             posts,

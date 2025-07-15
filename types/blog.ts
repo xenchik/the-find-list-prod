@@ -1,16 +1,15 @@
+import { MDXRemoteSerializeResult } from 'next-mdx-remote';
+
 export type Post = {
+    slug: string;
     title: string;
-    excerpt: string;
     date: string;
+    excerpt: string;
+    coverImage: string | null;
     tags?: string[];
-    content: string;
-    coverImage?: string;
-    schemaProducts?: {
-        name: string;
-        description: string;
-        image: string;
-        url: string;
+    content: MDXRemoteSerializeResult;
+    product?: {
         brand: string;
-        price?: string;
-    }[];
+        price: string;
+    };
 };

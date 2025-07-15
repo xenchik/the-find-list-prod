@@ -1,46 +1,98 @@
-// lib/blog.ts
+﻿// lib/blog.ts
 import fs from 'fs';
 import path from 'path';
 import matter from 'gray-matter';
-import { Post } from '../types/blog';
+import { serialize } from 'next-mdx-remote/serialize';
+import remarkGfm from 'remark-gfm';
+import remarkBreaks from 'remark-breaks';
+import rehypeSlug from 'rehype-slug';
 
 const contentDirectory = path.join(process.cwd(), 'content', 'blog');
+const supportedLocales = ['en', 'es', 'fr', 'ja', 'ko', 'zh'];
 
-// Get all slugs for a given locale
+function getLocaleDir(locale: string) {
+    if (!supportedLocales.includes(locale)) locale = 'en';
+    return path.join(contentDirectory, locale);
+}
+
 export function getPostSlugs(locale: string): string[] {
-    const localeDir = path.join(contentDirectory, locale);
+    const localeDir = getLocaleDir(locale);
     if (!fs.existsSync(localeDir)) return [];
     return fs.readdirSync(localeDir).filter((file) => file.endsWith('.md'));
 }
 
-// Get post by slug
-export function getPostBySlug(slug: string, locale: string): Post {
+/**
+ * Lightweight function to get only frontmatter metadata (no content)
+ * Useful for homepage listing to reduce data size
+ */
+export function getPostMetaData(locale: string) {
+    const slugs = getPostSlugs(locale);
+    const posts = slugs.map((slug) => {
+        const fullPath = path.join(getLocaleDir(locale), slug);
+        if (!fs.existsSync(fullPath)) return null;
+        const fileContents = fs.readFileSync(fullPath, 'utf8');
+        const { data } = matter(fileContents);
+
+        if (!data.title || !data.date || !data.excerpt) return null;
+
+        return {
+            slug: slug.replace(/\.md$/, ''),
+            title: data.title,
+            date: data.date,
+            excerpt: data.excerpt,
+            tags: data.tags || [],
+            coverImage: data.coverImage || null,
+        };
+    });
+
+    return posts.filter((p): p is NonNullable<typeof p> => !!p).sort((a, b) => (a.date > b.date ? -1 : 1));
+}
+
+/**
+ * Get full post with serialized MDX content
+ */
+export async function getPostBySlug(slug: string, locale: string) {
     const realSlug = slug.replace(/\.md$/, '');
-    const fullPath = path.join(contentDirectory, locale, `${realSlug}.md`);
+    const fullPath = path.join(getLocaleDir(locale), `${realSlug}.md`);
+
+    if (!fs.existsSync(fullPath)) return null;
+
     const fileContents = fs.readFileSync(fullPath, 'utf8');
     const { data, content } = matter(fileContents);
+
+    if (!data.title || !data.date || !data.excerpt) return null;
+
+    const mdxSource = await serialize(content, {
+        mdxOptions: {
+            remarkPlugins: [remarkGfm, remarkBreaks],
+            rehypePlugins: [rehypeSlug],
+        },
+    });
 
     return {
         slug: realSlug,
         title: data.title,
         date: data.date,
         excerpt: data.excerpt,
-        coverImage: data.coverImage || null,
         tags: data.tags || [],
-        content,
+        coverImage: data.coverImage || null,
+        product: data.product || null,
+        price: data?.product?.price || null,
+        brand: data?.product?.brand || null,
+        content: mdxSource,
     };
 }
 
-// Get all sorted posts for a locale
-export function getSortedPostsData(locale: string): Post[] {
+/**
+ * Get all posts fully (with content)
+ * Useful if you ever need the full list with MDX content
+ */
+export async function getSortedPostsData(locale: string) {
     const slugs = getPostSlugs(locale);
-    const posts = slugs
-        .map((slug) => getPostBySlug(slug, locale))
+    const posts = await Promise.all(
+        slugs.map((slug) => getPostBySlug(slug, locale))
+    );
+    return posts
+        .filter((p): p is NonNullable<typeof p> => !!p)
         .sort((a, b) => (a.date > b.date ? -1 : 1));
-    return posts;
-}
-
-// Exported for dynamic page
-export function getPostData(slug: string, locale: string): Post {
-    return getPostBySlug(slug, locale);
 }

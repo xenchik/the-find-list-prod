@@ -11,6 +11,15 @@ export default function LanguageSwitcher() {
         router.push({ pathname, query }, asPath, { locale: newLocale });
     };
 
+    const languageMap: Record<string, string> = {
+        en: 'English',
+        es: 'Español',
+        fr: 'Français',
+        ja: '日本語',
+        ko: '한국어',
+        zh: '中文',
+    };
+
     return (
         <div className="absolute top-6 right-6 text-sm text-gray-600 z-50">
             <select
@@ -21,21 +30,10 @@ export default function LanguageSwitcher() {
             >
                 {locales?.map((loc) => (
                     <option key={loc} value={loc}>
-                        {languageName(loc)}
+                        {languageMap[loc] || loc}
                     </option>
                 ))}
             </select>
         </div>
     );
-}
-
-function languageName(code: string) {
-    const map: Record<string, string> = {
-        en: 'English',
-        es: 'Español',
-        zh: '中文',
-        ja: '日本語',
-        ko: '한국어',
-    };
-    return map[code] || code;
 }

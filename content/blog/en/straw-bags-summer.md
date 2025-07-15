@@ -3,7 +3,7 @@ title: "The Best Summer Bags: Why We’re Obsessed with Straw Bags (Vintage & Ne
 date: "2025-07-01"
 excerpt: "Straw bags are the ultimate summer staple—from vintage treasures to new-season designer pieces. Here's why they’re back in style and how to find your dream one."
 tags: ["summer bags", "straw bags", "vintage bags", "new bags", "wishlist", "summer style"]
-coverImage: "/images/straw-bags-summer.jpg"
+coverImage:  "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//summer-dream.jpg"
 ---
 
 Summer is all about effortless style—and no accessory captures that feeling quite like a **straw bag**. Whether you're heading to the coast, strolling a city market, or chasing that sun-soaked vibe, straw bags offer the perfect mix of **style, nostalgia, and natural beauty**.
@@ -32,6 +32,10 @@ Here’s our curated list of vintage favorites and modern icons we’re dreaming
 ### 1. **Vintage Ferragamo Straw & Leather Bag**
 A rare gem from the 1980s–90s. These Ferragamo woven bags often feature structured silhouettes with smooth leather trim, metal logo details, and top handles. Elegant, understated, and hard to find—perfect for collectors and lovers of quiet luxury.
 
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+
 *💡 Tip: Add this to your wishlist to get notified if one pops up—it’s a seasonal treasure!*
 
 ---
@@ -39,6 +43,7 @@ A rare gem from the 1980s–90s. These Ferragamo woven bags often feature struct
 ### 2. **Loewe Small Basket Bag**
 An iconic summer staple. Handwoven in palm leaf with leather straps and the signature Anagram logo patch, the Loewe basket bag comes in various sizes and colors. Minimalist, practical, and always sells out.
 
+**[→ Shop Loewe Baskets on eBay](https://www.ebay.com/sch/i.html?_nkw=loewe+basket+bag&campid=your-affiliate-id)**
 - Available new and often secondhand in great condition.
 
 ---
@@ -81,6 +86,7 @@ Elegant and relaxed, this straw tote features leather accents, interior ties, an
 ### 8. **Kate Spade Wicker Novelty Bags**
 Looking for something quirky and fun? Kate Spade’s wicker bags are often shaped like pineapples, watermelons, or even picnic baskets. These are collector favorites and add whimsy to your summer wardrobe.
 
+[buy here](https://ebay.us/1B08l0)
 - Check vintage and resale platforms for rare seasonal designs.
 
 ---

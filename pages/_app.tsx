@@ -1,16 +1,18 @@
-// pages/_app.tsx
-import { AppProps } from 'next/app';
-import { createBrowserSupabaseClient } from '@supabase/auth-helpers-nextjs';
-import { SessionContextProvider } from '@supabase/auth-helpers-react';
-import { useState } from 'react';
-import '../styles/globals.css';
+// 1. Add this file: /pages/_app.tsx
+import type { AppProps } from 'next/app';
+import Head from 'next/head';
+import '../styles/globals.css'; // Make sure this file exists
 
 export default function MyApp({ Component, pageProps }: AppProps) {
-  const [supabaseClient] = useState(() => createBrowserSupabaseClient());
-
-  return (
-    <SessionContextProvider supabaseClient={supabaseClient} initialSession={pageProps.initialSession}>
-      <Component {...pageProps} />
-    </SessionContextProvider>
-  );
+    return (
+        <>
+            <Head>
+                <meta name="viewport" content="width=device-width, initial-scale=1" />
+                {/* Global SEO fallback */}
+                <meta name="description" content="Curated vintage, rare, and pre-loved designer bags." />
+                <link rel="icon" href="/favicon.ico" />
+            </Head>
+            <Component {...pageProps} />
+        </>
+    );
 }

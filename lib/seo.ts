@@ -1,37 +1,36 @@
-// lib/seo.ts
-export function getPostMeta({
+export const defaultTitle = 'The Find List';
+export const defaultDescription = 'Curated rare, vintage, and secondhand designer bags.';
+export const siteUrl = 'https://www.thefindlist.com';
+
+export function getSeoMeta({
     title,
     description,
-    coverImage,
     slug,
+    coverImage,
 }: {
     title: string;
     description: string;
-    coverImage?: string;
     slug: string;
+    coverImage?: string;
 }) {
-    const url = `https://www.thefindlist.com/blog/${slug}`;
+    const fullUrl = `${siteUrl}/blog/${slug}`;
+    const image = coverImage || `${siteUrl}/default-og.jpg`;
+
     return {
         title: `${title} | The Find List`,
         description,
         openGraph: {
             title,
             description,
-            images: [
-                {
-                    url: coverImage || "https://www.thefindlist.com/default-og.jpg",
-                    width: 1200,
-                    height: 630,
-                },
-            ],
-            url,
-            site_name: "The Find List",
+            images: [{ url: image, width: 1200, height: 630 }],
+            url: fullUrl,
+            site_name: 'The Find List',
         },
         twitter: {
-            card: "summary_large_image",
+            card: 'summary_large_image',
             title,
             description,
-            images: [coverImage || "https://www.thefindlist.com/default-og.jpg"],
+            images: [image],
         },
     };
 }

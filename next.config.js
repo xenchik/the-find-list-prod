@@ -2,7 +2,7 @@
 module.exports = {
     reactStrictMode: true,
     i18n: {
-        locales: ['en', 'ja', 'ko', 'es', 'zh'],
+        locales: ['en', 'es', 'fr', 'ja', 'ko', 'zh'],
         defaultLocale: 'en',
     },
 };
