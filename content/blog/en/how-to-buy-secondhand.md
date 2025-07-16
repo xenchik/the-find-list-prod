@@ -3,7 +3,7 @@ title: "Where (and How) to Buy Secondhand Designer Bags Online—Safely"
 date: "2025-07-11"
 excerpt: "What to know before shopping secondhand online—from return policies and buyer protection to trusted resale sites. A smart guide for fashion lovers and first-time buyers alike."
 tags: ["secondhand", "resale", "luxury shopping", "buying online", "safe shopping", "authenticity", "sustainable fashion"]
-coverImage: "/images/where-to-buy-secondhand.jpg"
+coverImage: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//many_bags_market.jpg"
 ---
 
 Buying a secondhand designer bag online can be a dream come true—or a costly mistake. With more people turning to resale for sustainability, rarity, or budget reasons, it’s more important than ever to shop smart, especially when you’re not seeing the bag in person.

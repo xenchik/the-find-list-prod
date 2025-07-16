@@ -2,10 +2,8 @@
 import Link from 'next/link';
 import Head from 'next/head';
 import Header from '../components/Header';
-import Footer from '../components/Footer';
-import { getSortedPostsData } from '../lib/blog';
-import { Post } from '../types/blog';
 import { getPostMetaData } from '../lib/blog';
+import { Post } from '../types/blog';
 
 type Props = {
     posts: Post[];
@@ -83,7 +81,6 @@ export default function Home({ posts }: Props) {
                     </ul>
                 </section>
             </main>
-            <Footer />
         </>
     );
 }

@@ -32,9 +32,20 @@ Here’s our curated list of vintage favorites and modern icons we’re dreaming
 ### 1. **Vintage Ferragamo Straw & Leather Bag**
 A rare gem from the 1980s–90s. These Ferragamo woven bags often feature structured silhouettes with smooth leather trim, metal logo details, and top handles. Elegant, understated, and hard to find—perfect for collectors and lovers of quiet luxury.
 
-[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
 
-**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+[![Salvatore Ferragamo Rattan Bag Shoulder Bag Raffia](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Salvatore_Ferragamo_Rattan_Bag.png)](https://ebay.us/8XxJxS)
+
+**[→ Shop this bag on eBay](https://ebay.us/8XxJxS)**
+
+[![Ferragamo Gancini Studio Bag Handbag 2WAY Leather Raffia](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Ferragamo_Gancini_Studio_Bag_Leather_Raffia.png)](https://ebay.us/C1GbJs)
+
+**[→ Shop this bag on eBay](https://ebay.us/C1GbJs)**
+
+[![Salvatore Ferragamo Gancini Handbag](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Salvatore_Ferragamo_Gancini_Handbag.png)](https://ebay.us/qulvSh)
+
+**[→ Shop this bag on eBay](https://ebay.us/qulvSh)**
+
+
 
 *💡 Tip: Add this to your wishlist to get notified if one pops up—it’s a seasonal treasure!*
 
@@ -42,6 +53,21 @@ A rare gem from the 1980s–90s. These Ferragamo woven bags often feature struct
 
 ### 2. **Loewe Small Basket Bag**
 An iconic summer staple. Handwoven in palm leaf with leather straps and the signature Anagram logo patch, the Loewe basket bag comes in various sizes and colors. Minimalist, practical, and always sells out.
+
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+
+
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+
+
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+
 
 **[→ Shop Loewe Baskets on eBay](https://www.ebay.com/sch/i.html?_nkw=loewe+basket+bag&campid=your-affiliate-id)**
 - Available new and often secondhand in great condition.
@@ -51,12 +77,42 @@ An iconic summer staple. Handwoven in palm leaf with leather straps and the sign
 ### 3. **Prada Raffia Tote**
 A bold favorite for fashion-forward summer lovers. Made from woven raffia and emblazoned with the Prada triangle logo, it’s light, unstructured, and roomy. Great for beach days or summer in the city.
 
+
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+
+
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+
+
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+
 - Also available in mini versions and vibrant seasonal shades.
 
 ---
 
 ### 4. **Vintage French Market Tote**
 These classic oversized totes are handwoven in Morocco and France, often featuring leather handles and open interiors. They're timeless and versatile—ideal for markets, beach escapes, or farmer’s market runs.
+
+
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+
+
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+
+
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
 
 - Often unbranded, but look for vintage models with patina or stamped leather.
 
@@ -65,6 +121,20 @@ These classic oversized totes are handwoven in Morocco and France, often featuri
 ### 5. **Chanel Straw Flap Bag (Vintage or New)**
 Straw meets couture. Chanel has made seasonal woven versions of their iconic flap bag, often with chain straps, leather trim, and CC closures. Highly collectible and very rare.
 
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+
+
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+
+
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+
 - Vintage versions from the ‘90s and early 2000s are most coveted.
 
 ---
@@ -72,12 +142,41 @@ Straw meets couture. Chanel has made seasonal woven versions of their iconic fla
 ### 6. **Jacquemus ‘Le Panier Soli’**
 Fun and playful, this mini straw bag features exaggerated handles and bright color accents. It’s a statement piece that feels fresh and youthful—perfect for summer festivals or rooftop drinks.
 
+
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+
+
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+
+
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+
 - Often comes with suede or canvas lining and can double as a clutch.
 
 ---
 
 ### 7. **Altuzarra Watermill Bag**
 Elegant and relaxed, this straw tote features leather accents, interior ties, and a structured base. It’s a favorite of editors for its blend of simplicity and polish.
+
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+
+
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+
+
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
 
 - Great mid-range designer option that flies under the radar.
 
@@ -89,19 +188,68 @@ Looking for something quirky and fun? Kate Spade’s wicker bags are often shape
 [buy here](https://ebay.us/1B08l0)
 - Check vintage and resale platforms for rare seasonal designs.
 
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+
+
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+
+
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+
+
 ---
 
 ### 9. **Saint Laurent Panier Tote**
 Understated luxury. Woven raffia or straw with leather shoulder straps and embossed logo detailing. It’s the elevated choice for someone who wants the summer look without sacrificing polish.
 
 - Durable, roomy, and great for travel.
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+
+
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+
+
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
 
 ---
 
 ### 10. **Vintage Etienne Aigner Straw Shoulder Bag**
 A hidden gem brand for vintage lovers. Etienne Aigner's 70s–90s straw bags often feature structured shapes, wooden or leather handles, and signature "A" logo charms. Affordable, well-made, and full of charm.
 
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+
+
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+
+
+[![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
+
+**[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
+
+
 ---
+
+### 11. LV 
+
+[![Capucines BB](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//LV_CappucinesBB_yellow_raffia.png)](https://ebay.us/ahJSPT)
+
+**[→ Shop this bag on eBay](https://ebay.us/ahJSPT)**
 
 ## How to Style a Straw Bag This Summer
 
