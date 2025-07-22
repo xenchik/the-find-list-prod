@@ -3,7 +3,7 @@ title: "Discover Your Dream Bag with The Find List: Your One-Stop Site for New a
 date: "2025-06-30"
 excerpt: "Find, track, and get notified about your dream luxury bags—new releases, vintage classics, and limited editions—all in one place."
 tags: ["luxury bags", "dream bags", "vintage bags", "new bags", "wishlist", "sustainable fashion"]
-coverImage: "/images/find-list-intro.jpg"
+coverImage: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//logoFind.png"
 ---
 
 Are you dreaming of the perfect luxury bag—whether it’s a brand new release or a rare vintage find? Welcome to **The Find List**, your one-stop site to search, track, and snag your dream bags all in one place.

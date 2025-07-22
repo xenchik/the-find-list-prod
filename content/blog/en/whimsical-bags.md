@@ -129,7 +129,7 @@ If it exists, The Find List will help you find it. 🕵️‍♀️
 
 Fashion should be fun. Whimsical bags prove that style doesn’t have to be serious to be iconic. Whether you’re a collector, a maximalist, or just love adding a twist to your outfit—there’s a wonderfully weird bag out there waiting for you.
 
-🎠 *Start your search (or your wishlist) today at [The Find List](https://yourwebsiteurl.com). You never know what you'll fall in love with.*
+🎠 *Start your search (or your wishlist) today at [The Find List](https://thefindlist.co). You never know what you'll fall in love with.*
 
 ---
 

@@ -6,6 +6,7 @@ import { getPostBySlug, getPostSlugs } from '../../lib/blog';
 import { Post } from '../../types/blog';
 import { getProductJsonLd } from '../../lib/jsonLdHelpers';
 import { MDXRemote, MDXRemoteSerializeResult } from 'next-mdx-remote';
+import { useRouter } from 'next/router';
 
 type Props = {
     post: Omit<Post, 'content'> & { content: MDXRemoteSerializeResult };
@@ -13,11 +14,23 @@ type Props = {
 };
 
 export default function BlogPost({ post, schema }: Props) {
+    const { locale = 'en' } = useRouter();
+
     return (
         <>
             <Head>
                 <title>{post.title} | The Find List</title>
                 <meta name="description" content={post.excerpt} />
+
+                <meta property="og:title" content={post.title} />
+                <meta property="og:description" content={post.excerpt} />
+                {post.coverImage && <meta property="og:image" content={post.coverImage} />}
+                <meta property="og:type" content="article" />
+                <meta property="og:locale" content={locale === 'fr' ? 'fr_FR' : 'en_US'} />
+
+                <meta name="twitter:card" content="summary_large_image" />
+                {post.coverImage && <meta name="twitter:image" content={post.coverImage} />}
+
                 {schema && (
                     <script
                         type="application/ld+json"
@@ -39,7 +52,6 @@ export default function BlogPost({ post, schema }: Props) {
                         />
                     )}
                     <div className="prose prose-lg max-w-none text-gray-800">
-                        {/* Render MDX content here */}
                         <MDXRemote {...post.content} />
                     </div>
                     {post.tags?.length > 0 && (
@@ -56,7 +68,7 @@ export default function BlogPost({ post, schema }: Props) {
                     )}
                 </article>
             </main>
-            <Footer />
+            
         </>
     );
 }

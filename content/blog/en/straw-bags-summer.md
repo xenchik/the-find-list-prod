@@ -78,6 +78,84 @@ An iconic summer staple. Handwoven in palm leaf with leather straps and the sign
 A bold favorite for fashion-forward summer lovers. Made from woven raffia and emblazoned with the Prada triangle logo, it’s light, unstructured, and roomy. Great for beach days or summer in the city.
 
 
+<div style={{ display: 'flex', flexWrap: 'wrap', gap: '1.5rem', margin: '2rem 0' }}>
+  <div style={{ flex: '1 1 calc(33.333% - 1rem)', textAlign: 'center', position: 'relative' }}>
+    <a href="https://ebay.us/8XxJxS" target="_blank" rel="nofollow sponsored noopener" style={{ textDecoration: 'none', color: 'inherit' }}>
+      <img
+        src="https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Salvatore_Ferragamo_Rattan_Bag.png"
+        alt="Salvatore Ferragamo Rattan Bag"
+        style={{ width: '100%', height: '280px', objectFit: 'cover', borderRadius: '0.5rem' }}
+      />
+      <div style={{ marginTop: '0.75rem' }}>
+        <p style={{ fontWeight: '600', fontSize: '1rem' }}>€295</p>
+        <p style={{ fontWeight: '500', fontSize: '0.95rem' }}>Salvatore Ferragamo</p>
+        <p style={{ fontSize: '0.9rem', color: '#555' }}>Rattan Shoulder Bag</p>
+        <p style={{ fontSize: '0.85rem', color: '#888' }}>via eBay</p>
+      </div>
+    </a>
+    <div style={{
+      position: 'absolute',
+      top: '0.75rem',
+      right: '0.75rem',
+      fontSize: '1.25rem',
+      cursor: 'pointer',
+      color: '#999'
+    }}>♡</div>
+  </div>
+
+  <div style={{ flex: '1 1 calc(33.333% - 1rem)', textAlign: 'center', position: 'relative' }}>
+    <a href="https://ebay.us/C1GbJs" target="_blank" rel="nofollow sponsored noopener" style={{ textDecoration: 'none', color: 'inherit' }}>
+      <img
+        src="https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Ferragamo_Gancini_Studio_Bag_Leather_Raffia.png"
+        alt="Ferragamo Gancini Studio Bag"
+        style={{ width: '100%', height: '280px', objectFit: 'cover', borderRadius: '0.5rem' }}
+      />
+      <div style={{ marginTop: '0.75rem' }}>
+        <p style={{ fontWeight: '600', fontSize: '1rem' }}>€385</p>
+        <p style={{ fontWeight: '500', fontSize: '0.95rem' }}>Salvatore Ferragamo</p>
+        <p style={{ fontSize: '0.9rem', color: '#555' }}>Gancini Studio Raffia</p>
+        <p style={{ fontSize: '0.85rem', color: '#888' }}>via eBay</p>
+      </div>
+    </a>
+    <div style={{
+      position: 'absolute',
+      top: '0.75rem',
+      right: '0.75rem',
+      fontSize: '1.25rem',
+      cursor: 'pointer',
+      color: '#999'
+    }}>♡</div>
+  </div>
+
+  <div style={{ flex: '1 1 calc(33.333% - 1rem)', textAlign: 'center', position: 'relative' }}>
+    <a href="https://ebay.us/qulvSh" target="_blank" rel="nofollow sponsored noopener" style={{ textDecoration: 'none', color: 'inherit' }}>
+      <img
+        src="https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Salvatore_Ferragamo_Gancini_Handbag.png"
+        alt="Ferragamo Gancini Handbag"
+        style={{ width: '100%', height: '280px', objectFit: 'cover', borderRadius: '0.5rem' }}
+      />
+      <div style={{ marginTop: '0.75rem' }}>
+        <p style={{ fontWeight: '600', fontSize: '1rem' }}>€329</p>
+        <p style={{ fontWeight: '500', fontSize: '0.95rem' }}>Salvatore Ferragamo</p>
+        <p style={{ fontSize: '0.9rem', color: '#555' }}>Gancini Shoulder Bag</p>
+        <p style={{ fontSize: '0.85rem', color: '#888' }}>via eBay</p>
+      </div>
+    </a>
+    <div style={{
+      position: 'absolute',
+      top: '0.75rem',
+      right: '0.75rem',
+      fontSize: '1.25rem',
+      cursor: 'pointer',
+      color: '#999'
+    }}>♡</div>
+  </div>
+</div>
+
+
+
+
+
 [![Shop this bag on eBay](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ferragamo.jpg)](https://www.ebay.com/itm/example-affiliate-link)
 
 **[→ Shop this bag on eBay](https://www.ebay.com/itm/example-affiliate-link)**
@@ -280,11 +358,10 @@ Straw bags aren’t just a trend—they’re a *summer ritual*. They return ever
 
 🌞 Ready to start your summer search?
 
-**Browse and wishlist your dream straw bag today at [The Find List](https://yourwebsiteurl.com).**
+**Browse and wishlist your dream straw bag today at [The Find List](https://thefindlist.co).**
 
 ---
 
 ### Suggested Meta Description
 
 Looking for the perfect summer bag? Discover 10 stunning straw bags—vintage and new—that we’re loving right now. From Ferragamo to Loewe, find and wishlist your dream one with The Find List.
-

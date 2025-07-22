@@ -15,7 +15,10 @@ export default function BlogIndex({ posts }: Props) {
         <>
             <Head>
                 <title>Blog | The Find List</title>
-                <meta name="description" content="Pre-loved luxury insights, guides & bag stories." />
+                <meta
+                    name="description"
+                    content="Pre-loved luxury insights, guides & bag stories."
+                />
             </Head>
             <Header />
             <main className="max-w-4xl mx-auto px-6 py-16">
@@ -55,7 +58,7 @@ export default function BlogIndex({ posts }: Props) {
 }
 
 export async function getStaticProps({ locale }: { locale: string }) {
-    const posts = getSortedPostsData(locale);
+    const posts = await getSortedPostsData(locale); // ✅ FIXED
     return {
         props: {
             posts,
