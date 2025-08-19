@@ -1,15 +1,62 @@
-import Head from 'next/head';
+// components/SEO.tsx
+import { NextSeo } from "next-seo";
 
-export default function SEO({ title, description }: { title: string; description: string }) {
+type SEOProps = {
+    title: string;
+    description: string;
+    url: string;
+    image?: string;
+    schema?: object;
+    locale?: string;
+    tags?: string[];
+};
+
+export default function SEO({
+    title,
+    description,
+    url,
+    image,
+    schema,
+    locale = "en_US",
+    tags = [],
+}: SEOProps) {
     return (
-        <Head>
-            <title>{title}</title>
-            <meta name="description" content={description} />
-            <meta property="og:title" content={title} />
-            <meta property="og:description" content={description} />
-            <meta property="og:type" content="article" />
-            <meta property="og:image" content="/cover.jpg" />
-            <meta name="twitter:card" content="summary_large_image" />
-        </Head>
+        <>
+            <NextSeo
+                title={`${title} | The Find List`}
+                description={description}
+                canonical={url}
+                openGraph={{
+                    title: title,
+                    description: description,
+                    url,
+                    locale,
+                    type: "article",
+                    images: image
+                        ? [{ url: image, alt: title, width: 1200, height: 630 }]
+                        : [],
+                    article: {
+                        tags,
+                        authors: ["The Find List"],
+                    },
+                }}
+                additionalMetaTags={[
+                    {
+                        name: "keywords",
+                        content: tags.join(", "),
+                    },
+                ]}
+            />
+
+            {/* Schema.org JSON-LD */}
+            {schema && (
+                <script
+                    type="application/ld+json"
+                    dangerouslySetInnerHTML={{
+                        __html: JSON.stringify(schema),
+                    }}
+                />
+            )}
+        </>
     );
 }

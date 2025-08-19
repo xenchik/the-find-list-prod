@@ -87,11 +87,11 @@ An iconic summer staple. Handwoven in palm leaf with leather straps and the sign
     {[
       {
         image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//LOEWE_Anagram_Basket_Bag_Straw.png",
-        price: "$769",
+        price: "$980",
         brand: "Loewe",
         name: "Anagram Basket Bag Straw",
         source: "via eBay",
-        href: "https://ebay.us/XrS4QF",
+        href: "https://ebay.us/qZX3HW",
       },
       {
         image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//LoeweBucketRaffiaYellow.png",
@@ -121,7 +121,7 @@ An iconic summer staple. Handwoven in palm leaf with leather straps and the sign
         image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Loewe_Murmaid_bucket.png",
         price: "$713",
         brand: "Loewe",
-        name: "Murmaid Bucket Bag",
+        name: "Mermaid Bucket Bag",
         source: "via eBay",
         href: "https://ebay.us/FS0ruv"
       },
@@ -171,37 +171,32 @@ A bold favorite for fashion-forward summer lovers. Made from woven raffia and em
 
 - Also available in mini versions and vibrant seasonal shades.
 
----
-
-### 5. **Chanel Straw Flap Bag (Vintage or New)**  
-Straw meets couture. Chanel has made seasonal woven versions of their iconic flap bag, often with chain straps, leather trim, and CC closures. Highly collectible and very rare.
-
 {(
   <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mt-6">
     {[
       {
-        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Chanel_Pink_Raffia_Shoulder.png",
-        price: "$3043",
-        brand: "Chanel",
-        name: "Pink Raffia Shoulder bag",
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Prada_Midollino_Wicker_Black.png",
+        price: "$1730",
+        brand: "Prada",
+        name: "Midollino Wicker Black",
         source: "via eBay",
-        href: "https://ebay.us/cPqGGa",
+        href: "https://ebay.us/HvHLRL",
       },
       {
-        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Chanel_Pink_Rattan_Vanity.png",
-        price: "$3280",
-        brand: "Chanel",
-        name: "Pink Vanity Bag",
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Prada_Navy_Blue_Raffia.png",
+        price: "$700",
+        brand: "Prada",
+        name: "Navy Blue Raffia",
         source: "via eBay",
-        href: "https://ebay.us/xxHMGP",
+        href: "https://ebay.us/60jxbi",
       },
       {
-        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Salvatore_Ferragamo_Gancini_Handbag.png",
-        price: "$1393",
-        brand: "Salvatore Ferragamo",
-        name: "Gancini Shoulder Bag",
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Prada_Raffia_Tote_Brown.png",
+        price: "$995",
+        brand: "Prada",
+        name: "Raffia Tote Brown",
         source: "via eBay",
-        href: "https://ebay.us/qulvSh",
+        href: "https://ebay.us/vjUBT8",
       },
     ].map((item, i) => (
       <a
@@ -232,21 +227,195 @@ Straw meets couture. Chanel has made seasonal woven versions of their iconic fla
   </div>
 )}
 
+---
+
+### 5. **Chanel Straw Flap Bag (Vintage or New)**  
+Straw meets couture. Chanel has made seasonal woven versions of their iconic flap bag, often with chain straps, leather trim, and CC closures. Highly collectible and very rare.
+
+{(
+  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mt-6">
+    {[
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Chanel_Pink_Raffia_Shoulder.png",
+        price: "$3043",
+        brand: "Chanel",
+        name: "Pink Raffia Shoulder bag",
+        source: "via eBay",
+        href: "https://ebay.us/vHioSE",
+      },
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Chanel_Pink_Rattan_Vanity.png",
+        price: "$3280",
+        brand: "Chanel",
+        name: "Pink Vanity Bag",
+        source: "via eBay",
+        href: "https://ebay.us/xxHMGP",
+      },
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//ChanelStrawBeige.png",
+        price: "$7708",
+        brand: "Chanel",
+        name: "Beige Straw Shoulder Bag",
+        source: "via eBay",
+        href: "https://ebay.us/Hqk4Ea",
+      },
+    ].map((item, i) => (
+      <a
+        key={i}
+        href={item.href}
+        target="_blank"
+        rel="nofollow sponsored noopener"
+        className="group block"
+      >
+        <div className="relative w-full h-[400px] bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition">
+          <img
+            src={item.image}
+            alt={item.name}
+            className="w-full h-full object-cover"
+          />
+          <button className="absolute top-2 right-2 bg-white/90 p-1 rounded-full hover:bg-pink-100">
+            ❤️
+          </button>
+        </div>
+        <div className="mt-2 text-sm text-center leading-tight space-y-1">
+          <div className="text-base font-semibold">{item.price}</div>
+          <div className="text-gray-700">{item.brand}</div>
+          <div className="text-gray-600 italic">{item.name}</div>
+          <div className="text-xs text-gray-500">{item.source}</div>
+        </div>
+      </a>
+    ))}
+  </div>
+)}
 *💡 Tip:*
 
 - Vintage versions from the ‘90s and early 2000s are most coveted.
 
 ---
 
-### 6. **Jacquemus ‘Le Panier Soli’**  
+### 6. **Gucci’**  
 Fun and playful, this mini straw bag features exaggerated handles and bright color accents. It’s a statement piece that feels fresh and youthful—perfect for summer festivals or rooftop drinks.
 
 - Often comes with suede or canvas lining and can double as a clutch.
 
+{(
+  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mt-6">
+    {[
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Gucci_Marmont_Raffia_Hibiscus_Red.png",
+        price: "$2438",
+        brand: "Gucci",
+        name: "Marmont Raffia Hibiscus Red",
+        source: "via eBay",
+        href: "https://ebay.us/YYusXr",
+      },
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Gucci_Horsebit_basket_bucket_bag.png",
+        price: "$970",
+        brand: "Gucci",
+        name: "Horsebit basket bucket bag",
+        source: "via eBay",
+        href: "https://ebay.us/BZdHw4",
+      },
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Gucci_Soho_Straw_Shoulder.png",
+        price: "$730",
+        brand: "Gucci",
+        name: "Soho Straw Shoulder Bag",
+        source: "via eBay",
+        href: "https://ebay.us/jaSQBH",
+      },
+    ].map((item, i) => (
+      <a
+        key={i}
+        href={item.href}
+        target="_blank"
+        rel="nofollow sponsored noopener"
+        className="group block"
+      >
+        <div className="relative w-full h-[400px] bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition">
+          <img
+            src={item.image}
+            alt={item.name}
+            className="w-full h-full object-cover"
+          />
+          <button className="absolute top-2 right-2 bg-white/90 p-1 rounded-full hover:bg-pink-100">
+            ❤️
+          </button>
+        </div>
+        <div className="mt-2 text-sm text-center leading-tight space-y-1">
+          <div className="text-base font-semibold">{item.price}</div>
+          <div className="text-gray-700">{item.brand}</div>
+          <div className="text-gray-600 italic">{item.name}</div>
+          <div className="text-xs text-gray-500">{item.source}</div>
+        </div>
+      </a>
+    ))}
+  </div>
+)}
+*💡 Tip:*
+
 ---
 
-### 7. **Altuzarra Watermill Bag**  
+### 7. **Celine**  
 Elegant and relaxed, this straw tote features leather accents, interior ties, and a structured base. It’s a favorite of editors for its blend of simplicity and polish.
+
+{(
+  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mt-6">
+    {[
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Celine_Mini_Triomphe_Raffia.png",
+        price: "$798",
+        brand: "Celine",
+        name: "Mini Triomphe Raffia",
+        source: "via eBay",
+        href: "https://ebay.us/ojMNhd",
+      },
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Celine_Panier_Basket_Raffia.png",
+        price: "$698",
+        brand: "Celine",
+        name: " Panier Basket Bag Raffia",
+        source: "via eBay",
+        href: "https://ebay.us/MLDG4u",
+      },
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Celine_Oval_Raffia_Leather.png",
+        price: "$1424",
+        brand: "Celine",
+        name: "Oval Cuir Triomphe Raffia",
+        source: "via eBay",
+        href: "https://ebay.us/vp7e9F",
+      },
+    ].map((item, i) => (
+      <a
+        key={i}
+        href={item.href}
+        target="_blank"
+        rel="nofollow sponsored noopener"
+        className="group block"
+      >
+        <div className="relative w-full h-[400px] bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition">
+          <img
+            src={item.image}
+            alt={item.name}
+            className="w-full h-full object-cover"
+          />
+          <button className="absolute top-2 right-2 bg-white/90 p-1 rounded-full hover:bg-pink-100">
+            ❤️
+          </button>
+        </div>
+        <div className="mt-2 text-sm text-center leading-tight space-y-1">
+          <div className="text-base font-semibold">{item.price}</div>
+          <div className="text-gray-700">{item.brand}</div>
+          <div className="text-gray-600 italic">{item.name}</div>
+          <div className="text-xs text-gray-500">{item.source}</div>
+        </div>
+      </a>
+    ))}
+  </div>
+)}
+*💡 Tip:*
 
 - Great mid-range designer option that flies under the radar.
 
@@ -275,36 +444,36 @@ Looking for something quirky and fun? Kate Spade’s wicker bags are often shape
         href: "https://ebay.us/5lIyRr",
       },
       {
-        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Loewe_Elephant_Raffia_small.png",
-        price: "$715",
-        brand: "Loewe",
-        name: "Small Elephant Basket Bag Raffia",
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Kate_Spade_Medium_Straw_Tote_Pink.png",
+        price: "$179",
+        brand: "Kate Spade",
+        name: "Medium Straw Tote",
         source: "via eBay",
-        href: "https://ebay.us/6m4snp",
+        href: "https://ebay.us/AZflEy",
       },
       {
-        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Loewe_Balloon_Frill_Bag_Blue_Raffia.png",
-        price: "$1330",
-        brand: "Loewe",
-        name: "Balloon Frill Bag Blue Raffia",
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Kate_Spade_Heart_Rattan.png",
+        price: "$179",
+        brand: "Kate Spade",
+        name: "Heart Rattan Bag",
         source: "via eBay",
-        href: "https://ebay.us/FONMrE"
+        href: "https://ebay.us/ytXKZF"
       },
       {
-        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Loewe_Murmaid_bucket.png",
-        price: "$713",
-        brand: "Loewe",
-        name: "Murmaid Bucket Bag",
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Kate_Spade_Honey_Bee_Straw_Tote.png",
+        price: "$269",
+        brand: "Kate Spade",
+        name: "Honey Bee Straw Tote",
         source: "via eBay",
-        href: "https://ebay.us/FS0ruv"
+        href: "https://ebay.us/CsalK0"
       },
       {
-        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Loewe_Bunny_Basket_raffia.png",
-        price: "$1084",
-        brand: "Loewe",
-        name: "Bunny Basket Raffia",
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Kate_Spade_Wicker_3D_Camera.png",
+        price: "$250",
+        brand: "Kate Spade",
+        name: "Wicker Camera Bag",
         source: "via eBay",
-        href: "https://ebay.us/sEBmkP"
+        href: "https://ebay.us/t4pa1E"
       },
     ].map((item, i) => (
       <a
@@ -337,8 +506,131 @@ Looking for something quirky and fun? Kate Spade’s wicker bags are often shape
 
 ---
 
-### 9. **Saint Laurent Panier Tote**  
+### 9. **Saint Laurent**  
 Understated luxury. Woven raffia or straw with leather shoulder straps and embossed logo detailing. It’s the elevated choice for someone who wants the summer look without sacrificing polish.
+
+
+{(
+  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mt-6">
+    {[
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Saint_Laurent_Panier_Basket_Black.png",
+        price: "$869",
+        brand: "Saint Laurent",
+        name: "Panier Basket Black",
+        source: "via eBay",
+        href: "https://ebay.us/HpnYjD",
+      },
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images/Saint_Laurent_Raffia_Black_Leather_Shoulder_bag.png",
+        price: "$839",
+        brand: "Saint Laurent",
+        name: "Raffia Leather Shoulder bag",
+        source: "via eBay",
+        href: "https://ebay.us/UMRemD",
+      },
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Saint_Laurent_Pannier_Medium_Raffia.png",
+        price: "$1154",
+        brand: "Saint Laurent",
+        name: "Pannier Medium Tote Raffia",
+        source: "via eBay",
+        href: "https://ebay.us/aj6r5H",
+      },
+    ].map((item, i) => (
+      <a
+        key={i}
+        href={item.href}
+        target="_blank"
+        rel="nofollow sponsored noopener"
+        className="group block"
+      >
+        <div className="relative w-full h-[400px] bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition">
+          <img
+            src={item.image}
+            alt={item.name}
+            className="w-full h-full object-cover"
+          />
+          <button className="absolute top-2 right-2 bg-white/90 p-1 rounded-full hover:bg-pink-100">
+            ❤️
+          </button>
+        </div>
+        <div className="mt-2 text-sm text-center leading-tight space-y-1">
+          <div className="text-base font-semibold">{item.price}</div>
+          <div className="text-gray-700">{item.brand}</div>
+          <div className="text-gray-600 italic">{item.name}</div>
+          <div className="text-xs text-gray-500">{item.source}</div>
+        </div>
+      </a>
+    ))}
+  </div>
+)}
+*💡 Tip:*
+
+- Durable, roomy, and great for travel.
+
+---
+
+
+### 10. **LV**  
+A hidden gem brand for vintage lovers. Etienne Aigner's 70s–90s straw bags often feature structured shapes, wooden or leather handles, and signature "A" logo charms. Affordable, well-made, and full of charm.
+
+{(
+  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mt-6">
+    {[
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//LV_CappucinesBB_yellow_raffia.png",
+        price: "$5212",
+        brand: "Louis Vuitton",
+        name: "Capucines BB Yellow",
+        source: "via eBay",
+        href: "https://ebay.us/98J1jj",
+      },
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//LV_Saint_Jaques.png",
+        price: "$3560",
+        brand: "Louis Vuitton",
+        name: "Saint Jacques Tote",
+        source: "via eBay",
+        href: "https://ebay.us/apyCbA",
+      },
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//LV_Petit_Raffia_Bucket.png",
+        price: "$2302",
+        brand: "Louis Vuitton",
+        name: "Petit Raffia Bucket",
+        source: "via eBay",
+        href: "https://ebay.us/zejryD",
+      },
+    ].map((item, i) => (
+      <a
+        key={i}
+        href={item.href}
+        target="_blank"
+        rel="nofollow sponsored noopener"
+        className="group block"
+      >
+        <div className="relative w-full h-[400px] bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition">
+          <img
+            src={item.image}
+            alt={item.name}
+            className="w-full h-full object-cover"
+          />
+          <button className="absolute top-2 right-2 bg-white/90 p-1 rounded-full hover:bg-pink-100">
+            ❤️
+          </button>
+        </div>
+        <div className="mt-2 text-sm text-center leading-tight space-y-1">
+          <div className="text-base font-semibold">{item.price}</div>
+          <div className="text-gray-700">{item.brand}</div>
+          <div className="text-gray-600 italic">{item.name}</div>
+          <div className="text-xs text-gray-500">{item.source}</div>
+        </div>
+      </a>
+    ))}
+  </div>
+)}
+*💡 Tip:*
 
 - Durable, roomy, and great for travel.
 
@@ -346,78 +638,218 @@ Understated luxury. Woven raffia or straw with leather shoulder straps and embos
 
 ### 10. **Miu Miu**
 
+{(
+  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mt-6">
+    {[
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//MiuMiu_Rattan_Pink_Canapa.png",
+        price: "$600",
+        brand: "Miu Miu",
+        name: "Canapa Rattan Pink",
+        source: "via eBay",
+        href: "https://ebay.us/EzSWnj",
+      },
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//MiuMiu_Unique_Rattan_Basket_Polkadot.png",
+        price: "$1364",
+        brand: "Miu Miu",
+        name: "Wicker Leather Basket",
+        source: "via eBay",
+        href: "https://ebay.us/roW5oz",
+      },
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//MiuMiu_Pink_Flowers_Raffia_Basket.png",
+        price: "$495",
+        brand: "Miu Miu",
+        name: "Pink Flowers Basket",
+        source: "via eBay",
+        href: "https://ebay.us/SSh6CF",
+      },
+    ].map((item, i) => (
+      <a
+        key={i}
+        href={item.href}
+        target="_blank"
+        rel="nofollow sponsored noopener"
+        className="group block"
+      >
+        <div className="relative w-full h-[400px] bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition">
+          <img
+            src={item.image}
+            alt={item.name}
+            className="w-full h-full object-cover"
+          />
+          <button className="absolute top-2 right-2 bg-white/90 p-1 rounded-full hover:bg-pink-100">
+            ❤️
+          </button>
+        </div>
+        <div className="mt-2 text-sm text-center leading-tight space-y-1">
+          <div className="text-base font-semibold">{item.price}</div>
+          <div className="text-gray-700">{item.brand}</div>
+          <div className="text-gray-600 italic">{item.name}</div>
+          <div className="text-xs text-gray-500">{item.source}</div>
+        </div>
+      </a>
+    ))}
+  </div>
+)}
+*💡 Tip:*
+
+- Great mid-range designer option that flies under the radar.
+
+
 ---
 
-### 10. **YSL**
+### 10. **Fendi**
 
----
+{(
+  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mt-6">
+    {[
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Fendi_Raffia_Flowers.png",
+        price: "$870",
+        brand: "Fendi",
+        name: "Raffia Flowers Crossbody",
+        source: "via eBay",
+        href: "https://ebay.us/OAen0j",
+      },
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Celine_Panier_Basket_Raffia.png",
+        price: "$698",
+        brand: "Celine",
+        name: " Panier Basket Bag Raffia",
+        source: "via eBay",
+        href: "https://ebay.us/MLDG4u",
+      },
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Celine_Oval_Raffia_Leather.png",
+        price: "$1424",
+        brand: "Celine",
+        name: "Oval Cuir Triomphe Raffia",
+        source: "via eBay",
+        href: "https://ebay.us/vp7e9F",
+      },
+    ].map((item, i) => (
+      <a
+        key={i}
+        href={item.href}
+        target="_blank"
+        rel="nofollow sponsored noopener"
+        className="group block"
+      >
+        <div className="relative w-full h-[400px] bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition">
+          <img
+            src={item.image}
+            alt={item.name}
+            className="w-full h-full object-cover"
+          />
+          <button className="absolute top-2 right-2 bg-white/90 p-1 rounded-full hover:bg-pink-100">
+            ❤️
+          </button>
+        </div>
+        <div className="mt-2 text-sm text-center leading-tight space-y-1">
+          <div className="text-base font-semibold">{item.price}</div>
+          <div className="text-gray-700">{item.brand}</div>
+          <div className="text-gray-600 italic">{item.name}</div>
+          <div className="text-xs text-gray-500">{item.source}</div>
+        </div>
+      </a>
+    ))}
+  </div>
+)}
+*💡 Tip:*
 
-### 10. **Vintage Etienne Aigner Straw Shoulder Bag**  
-A hidden gem brand for vintage lovers. Etienne Aigner's 70s–90s straw bags often feature structured shapes, wooden or leather handles, and signature "A" logo charms. Affordable, well-made, and full of charm.
+- Great mid-range designer option that flies under the radar.
+
 
 ---
 
 ### 11. **A couple more for the road :)**
 
-<div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '2rem', margin: '2rem 0' }}>
-
-  {[
-    {
-      href: "https://ebay.us/8XxJxS",
-      img: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Salvatore_Ferragamo_Rattan_Bag.png",
-      alt: "Salvatore Ferragamo Rattan Bag",
-      price: "€295",
-      brand: "Salvatore Ferragamo",
-      name: "Rattan Shoulder Bag",
-      source: "via eBay"
-    },
-    {
-      href: "https://ebay.us/C1GbJs",
-      img: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Ferragamo_Gancini_Studio_Bag_Leather_Raffia.png",
-      alt: "Ferragamo Gancini Studio Bag",
-      price: "€385",
-      brand: "Salvatore Ferragamo",
-      name: "Gancini Studio Raffia",
-      source: "via eBay"
-    },
-    {
-      href: "https://ebay.us/qulvSh",
-      img: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Salvatore_Ferragamo_Gancini_Handbag.png",
-      alt: "Ferragamo Gancini Handbag",
-      price: "€329",
-      brand: "Salvatore Ferragamo",
-      name: "Gancini Shoulder Bag",
-      source: "via eBay"
-    }
-  ].map(item => (
-    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', position: 'relative' }} key={item.href}>
-      <a href={item.href} target="_blank" rel="nofollow sponsored noopener" style={{ textDecoration: 'none', color: 'inherit' }}>
-        <div style={{ width: '100%', aspectRatio: '4 / 5', background: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden', borderRadius: '0.5rem' }}>
+{(
+  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mt-6">
+    {[
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//KateSpade_Basket_bag.png",
+        price: "$164",
+        brand: "Kate Spade",
+        name: "Basket Bag",
+        source: "via eBay",
+        href: "https://ebay.us/jPxc5G",
+      },
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//KateSpade_Buzz_Honey_Pot.png",
+        price: "$416",
+        brand: "Kate Spade",
+        name: "Buzz Honey Pot Bag",
+        source: "via eBay",
+        href: "https://ebay.us/5lIyRr",
+      },
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Kate_Spade_Medium_Straw_Tote_Pink.png",
+        price: "$179",
+        brand: "Kate Spade",
+        name: "Medium Straw Tote",
+        source: "via eBay",
+        href: "https://ebay.us/AZflEy",
+      },
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Kate_Spade_Heart_Rattan.png",
+        price: "$179",
+        brand: "Kate Spade",
+        name: "Heart Rattan Bag",
+        source: "via eBay",
+        href: "https://ebay.us/ytXKZF"
+      },
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Kate_Spade_Honey_Bee_Straw_Tote.png",
+        price: "$269",
+        brand: "Kate Spade",
+        name: "Honey Bee Straw Tote",
+        source: "via eBay",
+        href: "https://ebay.us/CsalK0"
+      },
+      {
+        image: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Kate_Spade_Wicker_3D_Camera.png",
+        price: "$250",
+        brand: "Kate Spade",
+        name: "Wicker Camera Bag",
+        source: "via eBay",
+        href: "https://ebay.us/t4pa1E"
+      },
+    ].map((item, i) => (
+      <a
+        key={i}
+        href={item.href}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="group block"
+      >
+        <div className="relative w-full aspect-[4/5] bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition">
           <img
-            src={item.img}
-            alt={item.alt}
-            style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+            src={item.image}
+            alt={item.name}
+            className="w-full h-full object-contain p-2"
           />
+          <button className="absolute top-2 right-2 bg-white/90 p-1 rounded-full hover:bg-pink-100">
+            ❤️
+          </button>
         </div>
-        <div style={{ marginTop: '0.75rem', lineHeight: '1.4' }}>
-          <p style={{ fontWeight: '600', fontSize: '1rem' }}>{item.price}</p>
-          <p style={{ fontWeight: '500', fontSize: '0.95rem' }}>{item.brand}</p>
-          <p style={{ fontSize: '0.9rem', color: '#555' }}>{item.name}</p>
-          <p style={{ fontSize: '0.85rem', color: '#888' }}>{item.source}</p>
+        <div className="mt-2 text-sm text-center leading-tight space-y-1">
+          <div className="text-base font-semibold">{item.price}</div>
+          <div className="text-gray-700">{item.brand}</div>
+          <div className="text-gray-600 italic">{item.name}</div>
+          <div className="text-xs text-gray-500">{item.source}</div>
         </div>
       </a>
-    </div>
-  ))}
+    ))}
+  </div>
+)}
 
-</div>
 
 ---
 
-### 11. LV
 
-[![Capucines BB](https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//LV_CappucinesBB_yellow_raffia.png)](https://ebay.us/ahJSPT)
-
-**[→ Shop this bag on eBay](https://ebay.us/ahJSPT)**
 
 ## How to Style a Straw Bag This Summer
 
@@ -428,6 +860,9 @@ A hidden gem brand for vintage lovers. Etienne Aigner's 70s–90s straw bags oft
 
 Straw bags go with everything—just pick your silhouette and mood.
 
+---
+
+add how to take care and store bags, or should it be a separate blog post? for taking care of and storing of raffia, straw, rattan and such bags?
 ---
 
 ## Add to Wishlist Before They Vanish
