@@ -10,11 +10,13 @@ import rehypeSlug from 'rehype-slug';
 const contentDirectory = path.join(process.cwd(), 'content', 'blog');
 const supportedLocales = ['en', 'es', 'fr', 'ja', 'ko', 'zh'];
 
+// Get folder path for a locale, default to 'en' if not supported
 function getLocaleDir(locale: string) {
     if (!supportedLocales.includes(locale)) locale = 'en';
     return path.join(contentDirectory, locale);
 }
 
+// Get all markdown filenames for a locale, return empty array if folder doesn't exist
 export function getPostSlugs(locale: string): string[] {
     const localeDir = getLocaleDir(locale);
     if (!fs.existsSync(localeDir)) return [];
@@ -29,6 +31,7 @@ export function getPostMetaData(locale: string) {
     const posts = slugs.map((slug) => {
         const fullPath = path.join(getLocaleDir(locale), slug);
         if (!fs.existsSync(fullPath)) return null;
+
         const fileContents = fs.readFileSync(fullPath, 'utf8');
         const { data } = matter(fileContents);
 
@@ -84,13 +87,16 @@ export async function getPostBySlug(slug: string, locale: string) {
 }
 
 /**
- * Get all posts fully (with content)
+ * Get all posts fully (with content) for a locale
  */
 export async function getSortedPostsData(locale: string) {
     const slugs = getPostSlugs(locale);
+    if (!slugs.length) return []; // Return empty array if folder missing
+
     const posts = await Promise.all(
         slugs.map((slug) => getPostBySlug(slug, locale))
     );
+
     return posts.filter((p): p is NonNullable<typeof p> => !!p)
         .sort((a, b) => (a.date > b.date ? -1 : 1));
 }
