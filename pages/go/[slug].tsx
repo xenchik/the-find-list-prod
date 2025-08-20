@@ -31,10 +31,9 @@ export default function RedirectPage() {
                 url = data?.url;
 
                 if (url) {
-                    await supabase
-                        .from('redirects')
-                        .update({ clicks: supabase.raw('clicks + 1') })
-                        .eq('slug', slug);
+                    await supabase.rpc('increment_click', { slug_input: slug });
+
+
                 }
             }
 
