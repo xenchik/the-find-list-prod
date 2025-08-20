@@ -24,19 +24,25 @@ export async function getLegalPage(locale: string, slug: string) {
         const fallbackContent = fs.readFileSync(fallbackPath, 'utf8');
         const { content, data } = matter(fallbackContent);
         const mdxSource = await serialize(content);
-        return { content: mdxSource, title: data.title };
+        return { content: mdxSource, title: data.title || slug };
     }
 
     const file = fs.readFileSync(fullPath, 'utf8');
     const { content, data } = matter(file);
     const mdxSource = await serialize(content);
-    return { content: mdxSource, title: data.title };
+    return { content: mdxSource, title: data.title || slug };
 }
 
 export function getLegalSlugs(locale: string): string[] {
     const dir = getLocaleDir(locale);
-    return fs
-        .readdirSync(dir)
-        .filter((f) => f.endsWith('.md'))
-        .map((f) => f.replace(/\.md$/, ''));
+
+    // Wrap in try/catch — if folder doesn't exist, return empty array
+    try {
+        return fs
+            .readdirSync(dir)
+            .filter((f) => f.endsWith('.md'))
+            .map((f) => f.replace(/\.md$/, ''));
+    } catch (e) {
+        return [];
+    }
 }
