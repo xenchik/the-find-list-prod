@@ -11,7 +11,7 @@ export default function Impressum() {
             </Head>
             <main className="max-w-3xl mx-auto px-4 py-12">
                 <h1 className="text-3xl font-bold mb-6">Impressum</h1>
-                <p><strong>Website Owner:</strong> Xenia Ovs</p>
+                <p><strong>Website Owner:</strong> The Find List</p>
                 <p><strong>Contact:</strong> hello@thefindlist.com</p>
                 <p><strong>Address:</strong> Your Address Here</p>
                 <p><strong>Responsible for content according to § 55 Abs. 2 RStV:</strong> Xenia Ovs</p>

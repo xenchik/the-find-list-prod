@@ -47,8 +47,7 @@ export default function BlogPost({ post, schema }: Props) {
                                 loading="lazy"
                             />
                             <figcaption className="text-xs text-gray-500 mt-2">
-                                Example: “Rows of Louis Vuitton resale bags showing different
-                                condition grades”
+                               
                             </figcaption>
                         </figure>
                     )}
@@ -84,7 +83,7 @@ export default function BlogPost({ post, schema }: Props) {
                     )}
                 </article>
             </main>
-            <Footer />
+            
         </>
     );
 }

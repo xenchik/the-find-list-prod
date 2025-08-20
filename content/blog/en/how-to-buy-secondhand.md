@@ -194,6 +194,3 @@ Before checking out, always ask:
 
 ---
 
-### Suggested Meta Description
-
-Buying a secondhand designer bag online? Learn how to shop safely with our guide to return policies, seller reputations, authentication risks, and trusted resale platforms.
