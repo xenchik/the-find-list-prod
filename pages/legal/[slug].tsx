@@ -5,9 +5,12 @@ import { MDXRemote } from 'next-mdx-remote';
 import Head from 'next/head';
 import { useRouter } from 'next/router';
 
-export default function LegalPage({ content, title }) {
-    const { locale } = useRouter();
+type Props = {
+    content: any;
+    title: string;
+};
 
+export default function LegalPage({ content, title }: Props) {
     return (
         <main className="max-w-3xl mx-auto px-6 py-20 font-serif">
             <Head>
@@ -22,8 +25,16 @@ export default function LegalPage({ content, title }) {
 
 export const getStaticProps: GetStaticProps = async ({ params, locale = 'en' }) => {
     const slug = params?.slug as string;
-    const page = await getLegalPage(locale, slug);
 
+    // Try to get page for current locale
+    let page = await getLegalPage(locale, slug);
+
+    // If missing, fallback to English
+    if (!page && locale !== 'en') {
+        page = await getLegalPage('en', slug);
+    }
+
+    // If still missing, return 404
     if (!page) {
         return { notFound: true };
     }
@@ -41,7 +52,11 @@ export const getStaticPaths: GetStaticPaths = async ({ locales }) => {
 
     for (const locale of locales || ['en']) {
         const slugs = getLegalSlugs(locale);
-        slugs.forEach((slug) => {
+
+        // If folder missing, fallback to English slugs
+        const effectiveSlugs = slugs.length ? slugs : getLegalSlugs('en');
+
+        effectiveSlugs.forEach((slug) => {
             paths.push({ params: { slug }, locale });
         });
     }
