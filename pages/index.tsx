@@ -1,5 +1,4 @@
-﻿// --- pages/index.tsx ---
-import Link from 'next/link';
+﻿import Link from 'next/link';
 import Head from 'next/head';
 import Header from '../components/Header';
 import { getPostMetaData } from '../lib/blog';
@@ -86,8 +85,7 @@ export default function Home({ posts }: Props) {
 }
 
 export async function getStaticProps({ locale }: { locale: string }) {
-    const posts = getPostMetaData(locale);
-
+    const posts = await getPostMetaData(locale); // ✅ Pass locale
     return {
         props: {
             posts,

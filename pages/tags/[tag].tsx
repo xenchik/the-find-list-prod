@@ -1,11 +1,18 @@
-// --- pages/tags/[tag].tsx ---
-import { useRouter } from 'next/router';
+﻿import { GetStaticPaths, GetStaticProps } from 'next';
 import Head from 'next/head';
 import Link from 'next/link';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
-import { getSortedPostsData } from '../../lib/blog';
-import { Post } from '../../types/blog';
+import { getSortedPostsData, getAllTags } from '../../lib/blog';
+
+type Post = {
+    slug: string;
+    title: string;
+    date: string;
+    excerpt: string;
+    tags: string[];
+    coverImage?: string | null;
+};
 
 type Props = {
     tag: string;
@@ -13,17 +20,17 @@ type Props = {
 };
 
 export default function TagPage({ tag, posts }: Props) {
-    const title = `Posts tagged with "${tag}"`;
-
     return (
         <>
             <Head>
-                <title>{title} | The Find List Blog</title>
-                <meta name="description" content={`Browse all blog posts tagged with ${tag}`} />
+                <title>{`Posts tagged "${tag}" | The Find List`}</title>
+                <meta name="description" content={`Browse all posts tagged with ${tag}`} />
             </Head>
             <Header />
             <main className="max-w-4xl mx-auto px-4 pt-12 pb-24">
-                <h1 className="text-3xl font-bold mb-8">{title}</h1>
+                <h1 className="text-3xl font-bold mb-8">
+                    {`Posts tagged with "${tag}"`}
+                </h1>
                 <ul className="space-y-8">
                     {posts.map((post) => (
                         <li key={post.slug}>
@@ -43,16 +50,23 @@ export default function TagPage({ tag, posts }: Props) {
     );
 }
 
-export async function getStaticPaths() {
-    const posts = getSortedPostsData();
-    const tags = Array.from(new Set(posts.flatMap((post) => post.tags || [])));
-    const paths = tags.map((tag) => ({ params: { tag } }));
-    return { paths, fallback: false };
-}
+export const getStaticPaths: GetStaticPaths = async ({ locales }) => {
+    const paths: { params: { tag: string }; locale?: string }[] = [];
 
-export async function getStaticProps({ params }: { params: { tag: string } }) {
-    const allPosts = getSortedPostsData();
-    const tag = params.tag;
+    for (const locale of locales || ['en']) {
+        const tags = await getAllTags(locale);
+        tags.forEach((tag) => {
+            paths.push({ params: { tag }, locale });
+        });
+    }
+
+    return { paths, fallback: false };
+};
+
+export const getStaticProps: GetStaticProps = async ({ params, locale }) => {
+    const allPosts = await getSortedPostsData(locale as string); // ✅ Pass locale
+    const tag = params?.tag as string;
     const posts = allPosts.filter((post) => post.tags?.includes(tag));
+
     return { props: { tag, posts } };
-}
+};

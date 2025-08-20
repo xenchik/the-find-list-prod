@@ -22,8 +22,7 @@ export function getPostSlugs(locale: string): string[] {
 }
 
 /**
- * Lightweight function to get only frontmatter metadata (no content)
- * Useful for homepage listing to reduce data size
+ * Get only frontmatter metadata
  */
 export function getPostMetaData(locale: string) {
     const slugs = getPostSlugs(locale);
@@ -45,7 +44,8 @@ export function getPostMetaData(locale: string) {
         };
     });
 
-    return posts.filter((p): p is NonNullable<typeof p> => !!p).sort((a, b) => (a.date > b.date ? -1 : 1));
+    return posts.filter((p): p is NonNullable<typeof p> => !!p)
+        .sort((a, b) => (a.date > b.date ? -1 : 1));
 }
 
 /**
@@ -85,14 +85,26 @@ export async function getPostBySlug(slug: string, locale: string) {
 
 /**
  * Get all posts fully (with content)
- * Useful if you ever need the full list with MDX content
  */
 export async function getSortedPostsData(locale: string) {
     const slugs = getPostSlugs(locale);
     const posts = await Promise.all(
         slugs.map((slug) => getPostBySlug(slug, locale))
     );
-    return posts
-        .filter((p): p is NonNullable<typeof p> => !!p)
+    return posts.filter((p): p is NonNullable<typeof p> => !!p)
         .sort((a, b) => (a.date > b.date ? -1 : 1));
+}
+
+/**
+ * Get all tags for a locale
+ */
+export async function getAllTags(locale: string): Promise<string[]> {
+    const posts = await getSortedPostsData(locale);
+    const tags = new Set<string>();
+
+    posts.forEach((post) => {
+        (post.tags || []).forEach((tag: string) => tags.add(tag));
+    });
+
+    return Array.from(tags).sort();
 }

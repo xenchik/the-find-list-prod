@@ -1,5 +1,4 @@
-﻿// pages/blog/index.tsx
-import Head from 'next/head';
+﻿import Head from 'next/head';
 import Link from 'next/link';
 import Header from '../../components/Header';
 import Footer from '../../components/Footer';
@@ -58,7 +57,7 @@ export default function BlogIndex({ posts }: Props) {
 }
 
 export async function getStaticProps({ locale }: { locale: string }) {
-    const posts = await getSortedPostsData(locale); // ✅ FIXED
+    const posts = await getSortedPostsData(locale); // ✅ Pass locale
     return {
         props: {
             posts,
