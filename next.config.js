@@ -6,6 +6,6 @@ module.exports = {
         defaultLocale: 'en',
     },
     images: {
-        domains: ['https://vwnjviqrtcwneniqxrwl.supabase.co'], // replace with your Supabase storage domain
+        domains: ['vwnjviqrtcwneniqxrwl.supabase.co'], // replace with your Supabase storage domain
     },
 };
