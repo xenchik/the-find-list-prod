@@ -193,4 +193,3 @@ Before checking out, always ask:
 - [Why Buy Secondhand? Sustainability & Smart Style](https://thefindlist.co/blog/why-secondhand)
 
 ---
-

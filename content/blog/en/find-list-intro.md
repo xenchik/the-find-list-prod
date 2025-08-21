@@ -3,7 +3,7 @@ title: "About The Find List: Your One-Stop Site for New & Vintage Luxury Bags"
 date: "2025-07-01"
 excerpt: "From wear on corners to authenticity cards, here's your checklist for assessing the condition of a pre-loved luxury bag—before you click 'buy'."
 tags: ["vintage bags", "secondhand", "bag condition", "luxury resale", "authenticity"]
-coverImage: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Japan_LV_Many.jpg"
+coverImage: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images/logoFind.png"
 ---
 
 # Discover Your Dream Bag with The Find List

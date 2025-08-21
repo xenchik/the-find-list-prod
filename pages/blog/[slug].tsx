@@ -46,16 +46,13 @@ export default function BlogPost({ post, schema }: Props) {
                                 className="w-full h-64 object-cover rounded-lg shadow"
                                 loading="lazy"
                             />
-                            <figcaption className="text-xs text-gray-500 mt-2">
-                               
-                            </figcaption>
+                            <figcaption className="text-xs text-gray-500 mt-2"></figcaption>
                         </figure>
                     )}
 
                     <div className="prose prose-lg max-w-none text-gray-800">
                         <MDXRemote {...post.content} />
 
-                        {/* Internal link example */}
                         <p className="mt-6">
                             👉 Want tips on spotting authentic pre-owned handbags? Check out
                             our{" "}
@@ -83,7 +80,6 @@ export default function BlogPost({ post, schema }: Props) {
                     )}
                 </article>
             </main>
-            
         </>
     );
 }
@@ -122,9 +118,13 @@ export async function getStaticPaths({ locales }: { locales: string[] }) {
 
     for (const locale of locales) {
         const slugs = getPostSlugs(locale);
+
+        // ⚡ DEBUG: log all slugs per locale
+        console.log("Slugs for locale", locale, slugs);
+
         slugs.forEach((slug) => {
             paths.push({
-                params: { slug: slug.replace(/\.md$/, "") },
+                params: { slug: slug.replace(/\.mdx?$/, "") },
                 locale,
             });
         });

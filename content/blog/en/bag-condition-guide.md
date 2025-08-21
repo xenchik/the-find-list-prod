@@ -3,7 +3,7 @@ title: "How to Evaluate a Secondhand Designer Bag: A Smart Shopper’s Guide"
 date: "2025-07-01"
 excerpt: "From wear on corners to authenticity cards, here's your checklist for assessing the condition of a pre-loved luxury bag—before you click 'buy'."
 tags: ["vintage bags", "secondhand", "bag condition", "luxury resale", "authenticity"]
-coverImage: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images//Japan_LV_Many.jpg"
+coverImage: "https://vwnjviqrtcwneniqxrwl.supabase.co/storage/v1/object/public/blog-images/show_with_bags.jpg"
 ---
 
 *Is that vintage Chanel flap bag really worth the price? Or could a “like new” Dior Saddle actually be hiding flaws you’ll regret?*  

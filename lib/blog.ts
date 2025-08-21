@@ -16,11 +16,14 @@ function getLocaleDir(locale: string) {
     return path.join(contentDirectory, locale);
 }
 
-// Get all markdown filenames for a locale, return empty array if folder doesn't exist
+// Get all markdown/MDX filenames for a locale
 export function getPostSlugs(locale: string): string[] {
     const localeDir = getLocaleDir(locale);
     if (!fs.existsSync(localeDir)) return [];
-    return fs.readdirSync(localeDir).filter((file) => file.endsWith('.md'));
+
+    return fs
+        .readdirSync(localeDir)
+        .filter((file) => file.endsWith('.md') || file.endsWith('.mdx'));
 }
 
 /**
@@ -38,7 +41,7 @@ export function getPostMetaData(locale: string) {
         if (!data.title || !data.date || !data.excerpt) return null;
 
         return {
-            slug: slug.replace(/\.md$/, ''),
+            slug: slug.replace(/\.(md|mdx)$/, ''),
             title: data.title,
             date: data.date,
             excerpt: data.excerpt,
@@ -47,7 +50,8 @@ export function getPostMetaData(locale: string) {
         };
     });
 
-    return posts.filter((p): p is NonNullable<typeof p> => !!p)
+    return posts
+        .filter((p): p is NonNullable<typeof p> => !!p)
         .sort((a, b) => (a.date > b.date ? -1 : 1));
 }
 
@@ -55,10 +59,13 @@ export function getPostMetaData(locale: string) {
  * Get full post with serialized MDX content
  */
 export async function getPostBySlug(slug: string, locale: string) {
-    const realSlug = slug.replace(/\.md$/, '');
-    const fullPath = path.join(getLocaleDir(locale), `${realSlug}.md`);
+    const realSlug = slug.replace(/\.(md|mdx)$/, '');
+    let fullPath = path.join(getLocaleDir(locale), `${realSlug}.md`);
 
-    if (!fs.existsSync(fullPath)) return null;
+    if (!fs.existsSync(fullPath)) {
+        fullPath = path.join(getLocaleDir(locale), `${realSlug}.mdx`);
+        if (!fs.existsSync(fullPath)) return null;
+    }
 
     const fileContents = fs.readFileSync(fullPath, 'utf8');
     const { data, content } = matter(fileContents);
@@ -91,13 +98,14 @@ export async function getPostBySlug(slug: string, locale: string) {
  */
 export async function getSortedPostsData(locale: string) {
     const slugs = getPostSlugs(locale);
-    if (!slugs.length) return []; // Return empty array if folder missing
+    if (!slugs.length) return [];
 
     const posts = await Promise.all(
         slugs.map((slug) => getPostBySlug(slug, locale))
     );
 
-    return posts.filter((p): p is NonNullable<typeof p> => !!p)
+    return posts
+        .filter((p): p is NonNullable<typeof p> => !!p)
         .sort((a, b) => (a.date > b.date ? -1 : 1));
 }
 
