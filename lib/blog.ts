@@ -122,3 +122,4 @@ export async function getAllTags(locale: string): Promise<string[]> {
 
     return Array.from(tags).sort();
 }
+ 
