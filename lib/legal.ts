@@ -1,4 +1,4 @@
-// lib/legal.ts
+﻿// lib/legal.ts
 import fs from 'fs';
 import path from 'path';
 import matter from 'gray-matter';
@@ -32,11 +32,11 @@ export async function getLegalPage(locale: string, slug: string) {
     const mdxSource = await serialize(content);
     return { content: mdxSource, title: data.title || slug };
 }
-
+ 
 export function getLegalSlugs(locale: string): string[] {
     const dir = getLocaleDir(locale);
 
-    // Wrap in try/catch � if folder doesn't exist, return empty array
+    // Wrap in try/catch — if folder doesn't exist, return empty array
     try {
         return fs
             .readdirSync(dir)
