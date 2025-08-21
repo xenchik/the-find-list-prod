@@ -17,7 +17,7 @@ Even though summer is winding down, we can’t stop dreaming about vacation-read
 Below, we’ve curated a list of our **favorite summer bags**—from pre-loved treasures to new-season designer pieces—all currently available on eBay. Think of it as your end-of-summer inspiration and **wishlist starter**.
 
 
----
+--- 
 
 ## 🌾 Straw, Wicker, Raffia Bags We Love This Summer
 
